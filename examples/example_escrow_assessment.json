@@ -1,0 +1,30 @@
+{
+  "vendor_perspective_escrow_assessment": {
+    "needed": true,
+    "reason": "Critical-infrastructure software: vendor failure could disrupt safety-relevant operations, so business continuity assurance is warranted.",
+    "escrow_type": "Source Code + Build Scripts + Documentation",
+    "estimated_annual_cost": 15000,
+    "release_conditions": [
+      "Vendor bankruptcy or insolvency",
+      "Vendor breach (sustained failure to provide contracted support)",
+      "Vendor abandonment (commonly 6-12+ months without updates, as defined in the agreement)",
+      "Force majeure preventing vendor from continuing operations"
+    ],
+    "agent_recommendation": "Independent escrow service (e.g. Escrow.com) or a law firm with an escrow practice",
+    "third_party_beneficiary": true
+  },
+  "customer_perspective_escrow_assessment": {
+    "needed": true,
+    "reason": "Critical-infrastructure customers commonly expect escrow as a standard term for safety-relevant software -- budget for it rather than treat it as a rare ask.",
+    "escrow_type": "Source Code + Build Scripts + Documentation + Build Environment",
+    "estimated_annual_cost": 12000,
+    "release_conditions": [
+      "Your organization's bankruptcy or insolvency",
+      "Material breach (sustained failure to provide contracted support)",
+      "Abandonment (commonly 6-12+ months without updates/support, as defined in the agreement)"
+    ],
+    "agent_recommendation": "Independent escrow service most customers will readily accept (e.g. Escrow.com)",
+    "third_party_beneficiary": true
+  },
+  "escrow_options_reference_text": "Cost and adoption figures below are commonly cited industry rules of thumb, not verified statistics -- confirm current pricing with an escrow agent and current customer expectations directly.\n\nESCROW AGENT OPTIONS\n\n1. Dedicated escrow service (e.g. Escrow.com or a similar established provider)\n   Typical cost: roughly $5K-15K per software product per year (market heuristic, unverified)\n   Pros: Established, customer-recognized, standardized process\n   Cons: Release process typically takes 1-3+ weeks, not immediate\n\n2. Law firm with an escrow practice\n   Typical cost: roughly $8K-20K per product per year, plus hourly fees for disputes (market heuristic, unverified)\n   Pros: Legal expertise built into the release-dispute process\n   Cons: More expensive; some customers prefer a dedicated escrow service instead\n\n3. In-house / vendor-held escrow (NOT RECOMMENDED)\n   Typical cost: minimal upfront\n   Pros: Full control, no third-party fees\n   Cons: Customers generally don't trust vendor-held escrow -- it defeats the purpose\n   of having an independent trigger for release\n\nWHAT TYPICALLY GOES INTO ESCROW\n  - Source code (latest released version)\n  - Build scripts and build environment configuration\n  - Technical/maintenance documentation\n  - Database schemas, where applicable\n  NOT typically included: credentials, API keys, or genuine trade secrets\n  unrelated to compiling/maintaining the deposited version\n\nCOMMON RELEASE TRIGGERS\n  - Vendor bankruptcy or insolvency filing\n  - Material breach (e.g. sustained failure to provide contracted support)\n  - Abandonment (commonly defined as 6-12+ months without updates or support,\n    exact threshold should be negotiated and defined in the agreement)\n  NOT typically valid triggers on their own:\n  - A single missed support ticket (absent a documented pattern)\n  - A vendor price increase (a commercial dispute, not an escrow trigger)\n\nTYPICAL TIMELINE\n  - Verification: recipient confirms the deposited materials actually build/run\n  - Release: commonly 7-30 days after a trigger is confirmed, depending on\n    the escrow agreement's dispute-resolution terms\n  - Ongoing responsibility: deposits must be kept current with each material\n    release, or the escrow becomes stale and less useful"
+}

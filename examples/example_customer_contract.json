@@ -1,0 +1,88 @@
+{
+  "context": {
+    "contract_type": "Customer",
+    "product_name": "Hosted Fleet Monitoring",
+    "software_type": "",
+    "support_duration_years": null,
+    "licensing_model": "SaaS",
+    "customer_type": "Critical Infrastructure",
+    "handles_industrial_data": true,
+    "has_ai": false,
+    "target_countries": [
+      "EU"
+    ]
+  },
+  "requirements": [
+    {
+      "category": "Strategic",
+      "clause_name": "Model Suitability: SaaS for Critical Infrastructure",
+      "description": "\ud83d\udd34 SaaS is frequently rejected outright by critical-infrastructure customers and their regulators, and should be treated as a major strategic red flag for this segment -- not a settled option.",
+      "sample_language": "N/A",
+      "why_required": "Critical-infrastructure buyers and their regulators commonly require on-premises or tightly constrained hosting for control and resilience reasons. SaaS is not universally prohibited, but proceeding with it requires a specific justification (e.g. sovereign/dedicated hosting, relevant certifications, contractual data-residency guarantees) agreed with the customer before commercial commitments are made.",
+      "negotiation_difficulty": "N/A",
+      "typical_push_back": "This is frequently a customer/regulator constraint, not a point your organization controls unilaterally.",
+      "when_critical": "Critical -- validate this strategic choice before proceeding"
+    },
+    {
+      "category": "Data Act",
+      "clause_name": "Data Access Rights",
+      "description": "Customer can request and export the industrial data your platform generates on their behalf.",
+      "sample_language": "Vendor shall, upon Customer's request, provide Customer with access to all data generated through Customer's use of the Product, in a structured, commonly used, and machine-readable format, without undue delay and free of charge.",
+      "why_required": "EU Data Act general applicability began 12 Sept 2025 -- if this clause isn't already in your SaaS contracts, that's already overdue, and the narrower connected-product design obligation follows on 12 Sept 2026.",
+      "negotiation_difficulty": "Hard",
+      "typical_push_back": "You may want to negotiate reasonable limits (rate limits, format, frequency) rather than unlimited access.",
+      "when_critical": "Critical -- add or confirm this clause now"
+    },
+    {
+      "category": "Data Act",
+      "clause_name": "Data Residency",
+      "description": "Industrial data resides within an agreed jurisdiction (commonly the EU for OES customers).",
+      "sample_language": "Vendor shall store and process Customer's industrial/operational data exclusively within the European Union, except as otherwise agreed in writing by Customer.",
+      "why_required": "NIS2-regulated (OES/IE) customers frequently require EU data residency as part of their own supply-chain risk management.",
+      "negotiation_difficulty": "Hard",
+      "typical_push_back": "Global infrastructure may make strict single-region residency costly.",
+      "when_critical": "For critical-infrastructure customers"
+    },
+    {
+      "category": "NIS2",
+      "clause_name": "Audit Rights (OES Requirement)",
+      "description": "Customer (or their regulator) can audit your organization's relevant security controls.",
+      "sample_language": "N/A",
+      "why_required": "NIS2-regulated customers must be able to assess supply-chain risk from their suppliers -- expect this to be requested, not a concession.",
+      "negotiation_difficulty": "Easy",
+      "typical_push_back": "Typically none -- critical-infrastructure customers expect this by default.",
+      "when_critical": "Always (for critical-infrastructure customers)"
+    },
+    {
+      "category": "NIS2",
+      "clause_name": "Third-Party Beneficiary (Sub-operator)",
+      "description": "Your customer's own downstream operators may need audit rights too.",
+      "sample_language": "Where Customer provides the Product, in whole or part, to its own downstream operators in furtherance of Customer's regulated services, such downstream operators shall be entitled to exercise the audit rights set out in this Agreement as third-party beneficiaries, subject to reasonable confidentiality safeguards.",
+      "why_required": "Where your customer is itself a supplier into a regulated operator's supply chain, that operator may need visibility further down the chain.",
+      "negotiation_difficulty": "Medium",
+      "typical_push_back": "Your organization may want to limit this to the direct customer relationship only.",
+      "when_critical": "For critical-infrastructure supply chains"
+    },
+    {
+      "category": "Standard",
+      "clause_name": "Source Code Escrow",
+      "description": "Critical-infrastructure customers commonly expect escrow as a standard term, not a negotiated extra.",
+      "sample_language": "Vendor shall deposit the Product's source code, build scripts, and technical documentation necessary to compile and maintain the Product with an independent escrow agent, and shall update such deposit within thirty (30) days of each major release.",
+      "why_required": "Business continuity assurance for the customer if your organization becomes unable to support the software.",
+      "negotiation_difficulty": "Hard",
+      "typical_push_back": "This is typically a customer requirement your organization needs to plan for, not a point of leverage.",
+      "when_critical": "Commonly expected for critical-infrastructure customers -- budget for escrow costs accordingly"
+    }
+  ],
+  "applicable_regulations": [
+    "Regulation (EU) 2024/2847 -- Cyber Resilience Act",
+    "  -> Vulnerability/incident reporting obligations apply from 11 Sept 2026; essential requirements and conformity assessment apply from 11 Dec 2027. Not a single 'live since 2024' obligation.",
+    "Directive (EU) 2022/2555 -- NIS2",
+    "  -> A directive, not a regulation -- binding only via each Member State's national transposition law (transposition deadline was 17 Oct 2024). Verify transposition status per jurisdiction before citing it as directly enforceable in a contract recital.",
+    "Regulation (EU) 2023/2854 -- EU Data Act",
+    "  -> General applicability (data access/portability rights) began 12 Sept 2025 -- already in force, not an upcoming deadline. The narrower connected-product 'access by design' obligation applies from 12 Sept 2026. These are two different deadlines; contracts silent on data access are already behind the first one, not early on the second."
+  ],
+  "timeline_warnings": [
+    "EU Data Act: general data-access/portability applicability began 12 Sept 2025 -- if this contract doesn't already address it, treat that as overdue, not upcoming. The connected-product 'access by design' obligation applies from 12 Sept 2026; add or confirm data-access clauses now."
+  ]
+}
